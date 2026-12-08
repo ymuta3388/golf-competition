@@ -1,115 +1,23 @@
 const DATA = {
   "events": [
-    {
-      "id": "open",
-      "name": "関西オープン",
-      "organizer": "KGU",
-      "entry": "2027-01",
-      "entryNote": "12月〜2月頃（推定）",
-      "date": "2027-03-15",
-      "dateNote": "3/15・23・25・26・30（過去調査メモ）",
-      "course": "有馬CC・アートレイクGC・小野東洋GC・よみうりCC・三木GC",
-      "fee": "22,000円（前年参考）",
-      "source": "https://www.kgu.gr.jp/game/"
-    },
-    {
-      "id": "ama",
-      "name": "関西アマチュア",
-      "organizer": "KGU",
-      "entry": "2027-01",
-      "entryNote": "1〜3月頃（推定）",
-      "date": "2027-04-13",
-      "dateNote": "4/13（過去調査メモ）",
-      "course": "小野GC・有馬ロイヤルGC・宝塚GC・城陽CC",
-      "fee": "22,000円（前年参考）",
-      "source": "https://www.kgu.gr.jp/game/"
-    },
-    {
-      "id": "pgs",
-      "name": "PGS全日本アマ",
-      "organizer": "PGS",
-      "entry": "2027-02",
-      "entryNote": "2/1（前年参考）",
-      "date": null,
-      "dateNote": "4月頃（前年参考）",
-      "course": null,
-      "fee": "6,600円（前年参考）",
-      "source": "https://www.pgs.or.jp/"
-    },
-    {
-      "id": "nikkan",
-      "name": "日刊アマ",
-      "organizer": "日刊スポーツ",
-      "entry": "2027-03",
-      "entryNote": "春頃（推定）",
-      "date": null,
-      "dateNote": "6〜7月頃（前年参考）",
-      "course": null,
-      "fee": null,
-      "source": "https://www.nikkanama-golf.com/"
-    },
-    {
-      "id": "social",
-      "name": "日本社会人ゴルフ選手権",
-      "organizer": "スポーツニッポン",
-      "entry": "2027-04",
-      "entryNote": "4/1（前年参考）",
-      "date": null,
-      "dateNote": "7〜8月頃（前年参考）",
-      "course": null,
-      "fee": "15,000円（前年参考）",
-      "source": "https://sponichi-plus-alpha.sponichi.net/"
-    },
-    {
-      "id": "midpgs",
-      "name": "PGS全日本ミッドアマ",
-      "organizer": "PGS",
-      "entry": "2027-05",
-      "entryNote": "5/1（前年参考）",
-      "date": null,
-      "dateNote": null,
-      "course": null,
-      "fee": null,
-      "source": "https://www.pgs.or.jp/"
-    },
-    {
-      "id": "mid",
-      "name": "関西ミッドアマ",
-      "organizer": "KGU",
-      "entry": "2027-07",
-      "entryNote": "夏頃（推定）",
-      "date": "2027-08-27",
-      "dateNote": "8/27（過去調査メモ）",
-      "course": "枚方CC・奈良国際GCほか",
-      "fee": null,
-      "source": "https://www.kgu.gr.jp/game/"
-    },
-    {
-      "id": "kyoto",
-      "name": "京都・滋賀オープン",
-      "organizer": "京都新聞等",
-      "entry": "2027-08",
-      "entryNote": "夏〜秋頃（推定）",
-      "date": null,
-      "dateNote": "秋頃（翌年決勝・推定）",
-      "course": null,
-      "fee": null,
-      "source": "https://ks-open.com/"
-    },
-    {
-      "id": "business",
-      "name": "PGS全日本ビジネスゴルファーズ",
-      "organizer": "PGS",
-      "entry": null,
-      "entryNote": "未確認",
-      "date": null,
-      "dateNote": null,
-      "course": null,
-      "fee": null,
-      "source": "https://www.pgs.or.jp/"
-    }
+    {"id":"open","name":"関西オープンゴルフ選手権","organizer":"関西ゴルフ連盟（KGU）","entry":null,"entryNote":"2027年募集開始日・締切：未公表／未確認","date":null,"dateNote":"2027年度主催競技日程の更新告知あり。日程PDF取得失敗のため日付・会場は未確認","course":"未確認（公式日程PDF取得失敗）","fee":"未公表","playFee":"未公表","eligibility":"2027年アマチュア予選の参加条件未確認。HCI 1.0・25〜49歳・KGU加盟クラブ会員の適合は未確認","practice":"未公表","notes":"2026-10-08にKGUが2027年度日程を更新。競技日程PDFの取得に失敗し詳細未確認。関西予選を含む個人競技かは要項確認待ち","source":"https://www.kgu.gr.jp/compe/news/","apply":"https://www.kgu.gr.jp/game/","pairing":null,"results":null,"checked":"2026-12-08"},
+    {"id":"ama","name":"関西アマチュアゴルフ選手権","organizer":"関西ゴルフ連盟（KGU）","entry":null,"entryNote":"2027年募集開始日・締切：未公表／未確認","date":null,"dateNote":"2027年度主催競技日程の更新告知あり。日程PDF取得失敗のため日付・会場は未確認","course":"未確認（公式日程PDF取得失敗）","fee":"未公表","playFee":"未公表","eligibility":"2027年競技規程未確認。HCI 1.0・25〜49歳・KGU加盟クラブ会員の適合は未確認","practice":"未公表","notes":"2026-10-08のKGU更新告知を確認。2027年度の競技要項・募集・会場情報のPDF取得に失敗","source":"https://www.kgu.gr.jp/compe/news/","apply":"https://www.kgu.gr.jp/game/","pairing":null,"results":null,"checked":"2026-12-08"},
+    {"id":"mid","name":"関西ミッドアマチュアゴルフ選手権","organizer":"関西ゴルフ連盟（KGU）","entry":null,"entryNote":"2027年募集開始日・締切：未公表／未確認","date":null,"dateNote":"2027年度主催競技日程の更新告知あり。日程PDF取得失敗のため日付・会場は未確認","course":"未確認（公式日程PDF取得失敗）","fee":"未公表","playFee":"未公表","eligibility":"2027年ミッドアマ年齢・所属・ハンディ条件未確認。25〜49歳の適合も未確認","practice":"未公表","notes":"2026-10-08のKGU更新告知を確認。2027年度要項PDFの取得失敗。年齢条件を前年情報から推定しない","source":"https://www.kgu.gr.jp/compe/news/","apply":"https://www.kgu.gr.jp/game/","pairing":null,"results":null,"checked":"2026-12-08"},
+    {"id":"pgs","name":"PGS全日本アマチュアゴルファーズ選手権","organizer":"日本パブリックゴルフ協会（PGS）","entry":null,"entryNote":"2027年度募集開始日・締切：未確認","date":null,"dateNote":"2027年度日程：未確認。公式ニュース一覧の最新表示から2027年該当情報を確認できず","course":"関西・西日本予選会場：未確認","fee":"未公表","playFee":"未公表","eligibility":"2027年度要項未確認。男子個人スクラッチ戦・HCI 1.0の適合は未確認","practice":"未公表","notes":"PGS公式ニュース・競技情報を確認。ニュースページの取得内容は2026年度情報が中心で、2027年要項・日程の確認に至らず","source":"https://www.pgs.or.jp/news","apply":"https://entry.pgs.or.jp/","pairing":null,"results":null,"checked":"2026-12-08"},
+    {"id":"midpgs","name":"PGS全日本ミッドアマチュアゴルファーズ選手権","organizer":"日本パブリックゴルフ協会（PGS）","entry":null,"entryNote":"2027年度募集開始日・締切：未確認","date":null,"dateNote":"2027年度日程：未確認","course":"関西・西日本予選会場：未確認","fee":"未公表","playFee":"未公表","eligibility":"2027年度年齢基準・競技資格未確認。25〜49歳の適合は未確認","practice":"未公表","notes":"PGS公式ニュース・競技情報を確認したが、2027年度ミッドアマの要項・日程を確認できず","source":"https://www.pgs.or.jp/news","apply":"https://entry.pgs.or.jp/","pairing":null,"results":null,"checked":"2026-12-08"},
+    {"id":"nikkan","name":"日刊アマゴルフ","organizer":"日刊スポーツ","entry":null,"entryNote":"2027年度公式募集情報：未確認","date":null,"dateNote":"未公表・未確認","course":"未公表・未確認","fee":"未公表・未確認","playFee":"未公表・未確認","eligibility":"2027年度公式要項未確認。関西予選・個人競技・参加資格のいずれも未確認","practice":"未公表・未確認","notes":"主催者公式の2027年度募集要項・予選日程を確認できず。前年情報は転用していない","source":"https://www.nikkansports.com/","apply":null,"pairing":null,"results":null,"checked":"2026-12-08"},
+    {"id":"social","name":"スポニチ日本社会人ゴルフ選手権","organizer":"スポーツニッポン新聞社","entry":null,"entryNote":"2027年度公式募集情報：未確認","date":null,"dateNote":"未公表・未確認","course":"未公表・未確認","fee":"未公表・未確認","playFee":"未公表・未確認","eligibility":"2027年度公式要項未確認。年齢・職業・ハンディ条件および関西予選の実施は未確認","practice":"未公表・未確認","notes":"主催者公式ページで2027年度要項・日程を確認できず。2026年度の条件を2027年確定条件として扱わない","source":"https://sponichi-plus-alpha.sponichi.net/golf/opencompe-golf/","apply":null,"pairing":null,"results":null,"checked":"2026-12-08"},
+    {"id":"kyoto","name":"第47回 京都・滋賀オープンゴルフ選手権","organizer":"京都新聞／大会実行委員会","entry":null,"entryNote":"アマチュア予選受付：2026年に各会場へ随時申込（2027年決勝進出枠）。募集開始日・締切日は未記載","date":"2027-03-24","dateNote":"決勝：2027/3/24・25","course":"センチュリーゴルフクラブ（決勝）。アマチュア予選は2026年に甲賀CC・日野GC・亀岡CCで実施","fee":"未確認（アマチュア予選申込書・各会場確認）","playFee":"未公表","eligibility":"公式案内にアマチュア予選の設定あり。25〜49歳のレギュラー区分に該当する可能性あり。居住地・所属クラブ・HCI条件は未確認","practice":"未公表","notes":"2026-12-01公式発表で2027年決勝日・会場を確認。アマチュア予選は2026年実施のため、2027年新規予選募集とは区別。個人戦の参加要項詳細は申込書で要確認","source":"https://ks-open.com/news/20260721-219/","apply":"https://ks-open.com/service/","pairing":"https://ks-open.com/service/","results":"https://ks-open.com/service/","checked":"2026-12-08"},
+    {"id":"osaka_champ","name":"大阪府ゴルフ選手権","organizer":"大阪府ゴルフ協会","entry":null,"entryNote":"2027年度予選申込：WEBのみと告知。受付開始・締切はPDF取得失敗のため未確認","date":null,"dateNote":"2027年度競技日程の掲載を2026-12-07に確認。日程PDF取得失敗のため開催日未確認","course":"未確認（公式日程PDF取得失敗）","fee":"未公表","playFee":"未公表","eligibility":"2027年度予選資格未確認。HCI 1.0・25〜49歳・KGU加盟クラブ会員の適合未確認","practice":"未公表","notes":"大阪府ゴルフ協会の2026-12-07新着情報で2027年度競技日程・シード権一覧の掲載、予選WEB申込のみを確認。リンク先PDFの取得に失敗","source":"https://www.osaka-golf.jp/","apply":"https://www.osaka-golf.jp/","pairing":null,"results":null,"checked":"2026-12-08"},
+    {"id":"osaka_ama","name":"大阪府民アマチュアゴルフ競技会（スクラッチの部）","organizer":"大阪府ゴルフ協会","entry":null,"entryNote":"2027年度募集開始日・締切：未確認","date":null,"dateNote":"2027年度競技日程の掲載を確認。PDF取得失敗のため開催日未確認","course":"未確認（公式日程PDF取得失敗）","fee":"未公表","playFee":"未公表","eligibility":"府民大会の居住・在勤等の条件未確認。対象者の大阪府要件適合も未確認。スクラッチ部の個人戦条件は要項確認待ち","practice":"未公表","notes":"大阪府ゴルフ協会の2027年度競技日程掲載を確認。日程・要項PDF取得に失敗したため詳細未確認","source":"https://www.osaka-golf.jp/","apply":"https://www.osaka-golf.jp/","pairing":null,"results":null,"checked":"2026-12-08"},
+    {"id":"national_sports","name":"国スポ成年男子 大阪府代表選考会","organizer":"大阪府ゴルフ協会","entry":null,"entryNote":"2027年度募集要項・締切：未確認","date":null,"dateNote":"2027年度選考会日程：未確認（公式日程PDF取得失敗）","course":"未確認","fee":"未公表","playFee":"未公表","eligibility":"大阪府代表の居住・在勤・年齢・選考要件未確認。25〜49歳の適合は未確認","practice":"未公表","notes":"大阪府ゴルフ協会の2027年度競技日程掲載を確認したが、PDF取得失敗により成年男子選考の具体日程・条件は未確認","source":"https://www.osaka-golf.jp/","apply":"https://www.osaka-golf.jp/","pairing":null,"results":null,"checked":"2026-12-08"},
+    {"id":"masters","name":"日本スポーツマスターズ選考会（大阪府・奈良県）","organizer":"各府県ゴルフ協会","entry":null,"entryNote":"2027年度募集要項：未確認","date":null,"dateNote":"2027年度日程：未確認","course":"未確認","fee":"未公表","playFee":"未公表","eligibility":"男子の対象年齢は55歳以上。25〜49歳の対象者は年齢条件により不適合","practice":"未公表","notes":"大阪府・奈良県の公式情報を確認。2027年度の選考要項は未確認。年齢要件から対象者は不適合","source":"https://www.osaka-golf.jp/","apply":"https://www.osaka-golf.jp/","pairing":null,"results":null,"checked":"2026-12-08"},
+    {"id":"nara_ama","name":"奈良県アマチュアゴルフ選手権","organizer":"奈良県ゴルフ協会（NGA）","entry":null,"entryNote":"2027年度日程・募集：未公表（確認できた公式ページは2025年度競技日程）","date":null,"dateNote":"2027年度未公表・未確認","course":"2027年度未公表・未確認","fee":"2027年度未公表","playFee":"未公表","eligibility":"NGA公式案内にある一般競技参加資格は奈良県在住または奈良県下企業在勤。対象者の居住・在勤地が未確認のため適合未確認","practice":"未公表","notes":"nga.cc公式競技ページは2025年度日程表示。2027年度日程の掲載を確認できず。2025年度参考条件を2027年確定情報として転用しない","source":"https://nga.cc/game.html","apply":"https://nga.cc/game.html","pairing":null,"results":null,"checked":"2026-12-08"},
+    {"id":"nara_kokuspo","name":"国スポ成年男子 奈良県代表選考会","organizer":"奈良県ゴルフ協会（NGA）","entry":null,"entryNote":"2027年度日程・募集：未公表・未確認","date":null,"dateNote":"2027年度未公表・未確認","course":"未公表・未確認","fee":"未公表","playFee":"未公表","eligibility":"奈良県代表の居住・在勤等の条件未確認。対象者の適合未確認","practice":"未公表","notes":"NGA公式競技日程ページで2027年度情報を確認できず。2025年度日程に掲載された国スポ選考会は参考情報に限定","source":"https://nga.cc/game.html","apply":"https://nga.cc/game.html","pairing":null,"results":null,"checked":"2026-12-08"},
+    {"id":"namihaya","name":"なみはやカップ","organizer":"大阪府ゴルフ協会","entry":null,"entryNote":"2027年度予選募集：未公表。予選日程は後日掲載と告知","date":null,"dateNote":"2027年度決勝日程・予選日程は公式PDF取得失敗のため未確認","course":"未確認","fee":"未公表","playFee":"未公表","eligibility":"2027年度の予選選考条件・個人戦該当性・対象者資格は未確認","practice":"未公表","notes":"大阪府ゴルフ協会の2027年度競技日程掲載は確認。詳細PDF取得失敗。2026年度なみはやカップの情報と混同しない","source":"https://www.osaka-golf.jp/","apply":"https://www.osaka-golf.jp/","pairing":null,"results":null,"checked":"2026-12-08"}
   ],
   "history": [
-    "2026-12-06 初期版作成（過去の調査メモを転記。公式再確認前）"
+    "2026-12-06 初期版作成（過去調査メモを含む。公式再確認前）",
+    "2026-12-08 公式情報を再確認。KGU・大阪府ゴルフ協会の2027年度日程掲載、京都・滋賀オープン2027決勝情報を確認。NGA公式掲載は2025年度、PGS公式ニュースは2026年度中心。KGU・大阪府PDF取得失敗および未公表情報を明示。参加資格は未確認を適合扱いせず。"
   ]
 };
