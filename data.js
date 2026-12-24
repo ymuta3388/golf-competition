@@ -619,7 +619,7 @@ const DATA = {
         "format": "適合（個人競技）",
         "kansaiQualifier": "適合（2026年兵庫県内予選4日程、2027年未公表）"
       }
-    }
+    },
     {
       "id": "kgu_monthly",
       "name": "KGU関西ゴルフ連盟 男子月例競技会（2027年度）",
